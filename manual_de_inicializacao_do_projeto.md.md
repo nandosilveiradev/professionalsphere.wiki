@@ -26,7 +26,7 @@ nvm use 20
 nvm alias default 20
 node -v   # Deve exibir v20.x.x
 npm -v    # Deve exibir versão compatível
-
+```
 ## 3. Clonando o repositório
 
 git clone git@github.com:nandosilveiradev/professionalsphere.git
