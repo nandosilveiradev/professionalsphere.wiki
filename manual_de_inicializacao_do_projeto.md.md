@@ -77,9 +77,9 @@ NODE_ENV=production
 
 ## 7. Configuração do Docker
 
-    Certifique-se de que docker-compose.yml e Dockerfile estão na pasta correta.
+Certifique-se de que docker-compose.yml e Dockerfile estão na pasta correta.
 
-    Build e startup do projeto:
+Build e startup do projeto:
 
 docker compose down -v
 docker compose up -d --build
