@@ -29,8 +29,8 @@ npm -v    # Deve exibir versão compatível
 ```
 ## 3. Clonando o repositório
 
-git clone git@github.com:nandosilveiradev/professionalsphere.git
-cd professionalsphere
+```git clone git@github.com:nandosilveiradev/professionalsphere.git
+cd professionalsphere```
 
 ## 4. Configuração do Git
 
