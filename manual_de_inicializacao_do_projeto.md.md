@@ -32,8 +32,8 @@ cd professionalsphere
 ---
 ## 4. Configuração do Git
 ```bash
-git config --global user.name "Fernando"
-git config --global user.email "fernandosilveiradev@gmail.com"
+git config --global user.name "user"
+git config --global user.email "email"
 git config --global --list
 ```
 ---
